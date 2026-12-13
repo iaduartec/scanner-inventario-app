@@ -31,6 +31,9 @@
     "@capacitor/cli": "^8.6.0",
     "@resvg/resvg-js": "^2.6.2"
   },
+  "allowScripts": {
+    "tesseract.js@7.0.0": false
+  },
   "overrides": {"uuid": "11.1.1",
       "minimatch": "11.0.1"}
 }
